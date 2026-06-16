@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "798699809095",
+    "project_id": "onpickup-165f8",
+    "storage_bucket": "onpickup-165f8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:798699809095:android:41710dd5e392e2883a4462",
+        "android_client_info": {
+          "package_name": "com.aegiiz.onpick"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbGMciKid61fBwP_J1sEeXnLce2qmSO_E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:798699809095:android:92e92ad6e7ca09fa3a4462",
+        "android_client_info": {
+          "package_name": "com.aegiiz.onpickup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbGMciKid61fBwP_J1sEeXnLce2qmSO_E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:798699809095:android:893a57f50caff3163a4462",
+        "android_client_info": {
+          "package_name": "com.aegiiz.onpickup_driver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbGMciKid61fBwP_J1sEeXnLce2qmSO_E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
